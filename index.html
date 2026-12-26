@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de incidencias</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Gestor de incidencias</h1>
+    </header>
+
+    <main>
+        <form>
+            <label for="titulo">Titulo</label>
+            <input type="text" id="titulo" name="titulo" required minlength="5">
+
+            <label for="correo">Tu correo</label>
+            <input type="email" id="correo" name="correo" required>
+
+            <fieldset>
+                <legend>Categoria</legend>
+                <label> <input type="radio" name="categoria" value="hardware" required>Hardware</label>
+                <label> <input type="radio" name="categoria" value="software" required>Software</label>
+                <label> <input type="radio" name="categoria" value="red" required>Red</label>
+            </fieldset>
+
+            <label for="fecha">Fecha de la incidencia</label>
+            <input type="date" id="fecha" name="fecha" required>
+
+            <label for="prioridad">Prioridad</label>
+            <select name="prioridad" id="prioridad">
+                <option value="baja">Baja</option>
+                <option value="media" selected>Media</option>
+                <option value="alta">Alta</option>
+            </select>
+
+            <label for="description">Descripción</label>
+            <textarea name="descripcion" id="descripcion" rows="4"></textarea>
+
+            <button type="submit">Crear incidencia</button>
+        </form>
+
+        <section>
+            <h2>Incidencias abiertas</h2>
+
+            <article class="prioridad-alta">
+                <h3>La impresora no responde</h3>
+                <p>Hardware · Prioridad alta</p>
+            </article>
+
+            <article class="prioridad-media">
+                <h3>El correo tarda en sincronizar</h3>
+                <p>Software · Prioridad media</p>
+            </article>
+
+            <article class="prioridad-baja">
+                <h3>Cambiar el nombre de la wifi</h3>
+                <p>Red · Prioridad baja</p>
+            </article>
+        </section>
+    </main>
+</body>
+
+</html>
