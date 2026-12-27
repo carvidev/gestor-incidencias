@@ -99,3 +99,6 @@ article p {
     border-left-color: #16a34a;
 }
 
+[hidden] {
+    display: none;
+}
